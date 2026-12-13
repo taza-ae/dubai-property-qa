@@ -1,0 +1,36 @@
+name: An item looks wrong
+description: A gold answer, a question or its Arabic that is wrong, unclear or out of date.
+title: "[item] "
+labels: ["item"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please link the official page or law that shows the right answer.
+        Do not post personal details or private documents here; issues are public.
+  - type: input
+    id: item
+    attributes:
+      label: Item id
+      description: For example "ri-06" (see data/questions.csv).
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong
+      options:
+        - The gold answer
+        - The English question is unclear
+        - The Arabic question
+        - The rule has changed
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Details and source
+      description: What it should say, with the link to the official source.
+    validations:
+      required: true

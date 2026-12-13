@@ -1,0 +1,19 @@
+task: dubai_property_qa_en
+tag: dubai_property_qa
+dataset_path: taza-ae/dubai-property-qa
+test_split: test
+output_type: generate_until
+doc_to_text: !function utils.doc_to_text_en
+doc_to_target: answer
+process_results: !function utils.process_results
+generation_kwargs:
+  until: []
+  max_gen_toks: 1024
+  do_sample: false
+  temperature: 0.0
+metric_list:
+  - metric: acc
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0

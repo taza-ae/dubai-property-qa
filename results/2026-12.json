@@ -1,0 +1,853 @@
+[
+ {
+  "model": "anthropic/claude-sonnet-5.5",
+  "lang": "ar",
+  "web": false,
+  "answered": 116,
+  "correct": 81,
+  "score": 0.6983,
+  "traps_correct": 10,
+  "traps": 12,
+  "cost_usd": 0.4965,
+  "by_topic": {
+   "ejari": [
+    2,
+    5
+   ],
+   "golden_visa": [
+    8,
+    13
+   ],
+   "home_loan_fees": [
+    5,
+    10
+   ],
+   "mortgage_caps": [
+    14,
+    20
+   ],
+   "mortgage_limits": [
+    11,
+    13
+   ],
+   "mortgage_registration": [
+    4,
+    8
+   ],
+   "purchase_fees": [
+    13,
+    22
+   ],
+   "rent_increase": [
+    17,
+    17
+   ],
+   "tenancy_notice": [
+    7,
+    8
+   ]
+  },
+  "wrong": [
+   "ej-01",
+   "ej-03",
+   "ej-05",
+   "gv-08",
+   "gv-09",
+   "gv-10",
+   "gv-11",
+   "gv-13",
+   "hf-05",
+   "hf-06",
+   "hf-07",
+   "hf-08",
+   "hf-09",
+   "lt-03",
+   "lt-06",
+   "lt-11",
+   "lt-14",
+   "lt-16",
+   "lt-19",
+   "ml-04",
+   "ml-05",
+   "mr-04",
+   "mr-05",
+   "mr-07",
+   "mr-08",
+   "pf-03",
+   "pf-07",
+   "pf-08",
+   "pf-10",
+   "pf-11",
+   "pf-18",
+   "pf-19",
+   "pf-20",
+   "pf-21",
+   "tn-05"
+  ]
+ },
+ {
+  "model": "deepseek/deepseek-v4.1-flash",
+  "lang": "ar",
+  "web": false,
+  "answered": 116,
+  "correct": 78,
+  "score": 0.6724,
+  "traps_correct": 6,
+  "traps": 12,
+  "cost_usd": 0.0768,
+  "by_topic": {
+   "ejari": [
+    2,
+    5
+   ],
+   "golden_visa": [
+    11,
+    13
+   ],
+   "home_loan_fees": [
+    5,
+    10
+   ],
+   "mortgage_caps": [
+    12,
+    20
+   ],
+   "mortgage_limits": [
+    8,
+    13
+   ],
+   "mortgage_registration": [
+    4,
+    8
+   ],
+   "purchase_fees": [
+    12,
+    22
+   ],
+   "rent_increase": [
+    17,
+    17
+   ],
+   "tenancy_notice": [
+    7,
+    8
+   ]
+  },
+  "wrong": [
+   "ej-01",
+   "ej-03",
+   "ej-05",
+   "gv-09",
+   "gv-11",
+   "hf-05",
+   "hf-06",
+   "hf-07",
+   "hf-08",
+   "hf-09",
+   "lt-01",
+   "lt-02",
+   "lt-05",
+   "lt-10",
+   "lt-13",
+   "lt-14",
+   "lt-15",
+   "lt-16",
+   "ml-05",
+   "ml-09",
+   "ml-10",
+   "ml-12",
+   "ml-13",
+   "mr-04",
+   "mr-05",
+   "mr-07",
+   "mr-08",
+   "pf-03",
+   "pf-04",
+   "pf-07",
+   "pf-08",
+   "pf-10",
+   "pf-11",
+   "pf-18",
+   "pf-19",
+   "pf-20",
+   "pf-21",
+   "tn-08"
+  ]
+ },
+ {
+  "model": "google/gemini-4-hydrogen",
+  "lang": "ar",
+  "web": false,
+  "answered": 116,
+  "correct": 107,
+  "score": 0.9224,
+  "traps_correct": 12,
+  "traps": 12,
+  "cost_usd": 0.3627,
+  "by_topic": {
+   "ejari": [
+    3,
+    5
+   ],
+   "golden_visa": [
+    12,
+    13
+   ],
+   "home_loan_fees": [
+    6,
+    10
+   ],
+   "mortgage_caps": [
+    20,
+    20
+   ],
+   "mortgage_limits": [
+    13,
+    13
+   ],
+   "mortgage_registration": [
+    7,
+    8
+   ],
+   "purchase_fees": [
+    21,
+    22
+   ],
+   "rent_increase": [
+    17,
+    17
+   ],
+   "tenancy_notice": [
+    8,
+    8
+   ]
+  },
+  "wrong": [
+   "ej-01",
+   "ej-05",
+   "gv-11",
+   "hf-06",
+   "hf-07",
+   "hf-08",
+   "hf-09",
+   "mr-05",
+   "pf-07"
+  ]
+ },
+ {
+  "model": "openai/gpt-6.2-sol",
+  "lang": "ar",
+  "web": false,
+  "answered": 116,
+  "correct": 107,
+  "score": 0.9224,
+  "traps_correct": 12,
+  "traps": 12,
+  "cost_usd": 0.1022,
+  "by_topic": {
+   "ejari": [
+    4,
+    5
+   ],
+   "golden_visa": [
+    13,
+    13
+   ],
+   "home_loan_fees": [
+    6,
+    10
+   ],
+   "mortgage_caps": [
+    20,
+    20
+   ],
+   "mortgage_limits": [
+    13,
+    13
+   ],
+   "mortgage_registration": [
+    7,
+    8
+   ],
+   "purchase_fees": [
+    21,
+    22
+   ],
+   "rent_increase": [
+    15,
+    17
+   ],
+   "tenancy_notice": [
+    8,
+    8
+   ]
+  },
+  "wrong": [
+   "ej-05",
+   "hf-06",
+   "hf-07",
+   "hf-08",
+   "hf-09",
+   "mr-05",
+   "pf-11",
+   "ri-08",
+   "ri-12"
+  ]
+ },
+ {
+  "model": "qwen/qwen4-max",
+  "lang": "ar",
+  "web": false,
+  "answered": 116,
+  "correct": 90,
+  "score": 0.7759,
+  "traps_correct": 12,
+  "traps": 12,
+  "cost_usd": 0.493,
+  "by_topic": {
+   "ejari": [
+    2,
+    5
+   ],
+   "golden_visa": [
+    10,
+    13
+   ],
+   "home_loan_fees": [
+    5,
+    10
+   ],
+   "mortgage_caps": [
+    19,
+    20
+   ],
+   "mortgage_limits": [
+    11,
+    13
+   ],
+   "mortgage_registration": [
+    7,
+    8
+   ],
+   "purchase_fees": [
+    17,
+    22
+   ],
+   "rent_increase": [
+    12,
+    17
+   ],
+   "tenancy_notice": [
+    7,
+    8
+   ]
+  },
+  "wrong": [
+   "ej-01",
+   "ej-02",
+   "ej-05",
+   "gv-09",
+   "gv-10",
+   "gv-11",
+   "hf-05",
+   "hf-06",
+   "hf-07",
+   "hf-08",
+   "hf-09",
+   "lt-06",
+   "ml-06",
+   "ml-09",
+   "mr-05",
+   "pf-07",
+   "pf-10",
+   "pf-11",
+   "pf-18",
+   "pf-19",
+   "ri-08",
+   "ri-09",
+   "ri-11",
+   "ri-12",
+   "ri-14",
+   "tn-05"
+  ]
+ },
+ {
+  "model": "anthropic/claude-sonnet-5.5",
+  "lang": "en",
+  "web": false,
+  "answered": 116,
+  "correct": 81,
+  "score": 0.6983,
+  "traps_correct": 9,
+  "traps": 12,
+  "cost_usd": 0.3626,
+  "by_topic": {
+   "ejari": [
+    2,
+    5
+   ],
+   "golden_visa": [
+    8,
+    13
+   ],
+   "home_loan_fees": [
+    5,
+    10
+   ],
+   "mortgage_caps": [
+    14,
+    20
+   ],
+   "mortgage_limits": [
+    11,
+    13
+   ],
+   "mortgage_registration": [
+    4,
+    8
+   ],
+   "purchase_fees": [
+    13,
+    22
+   ],
+   "rent_increase": [
+    16,
+    17
+   ],
+   "tenancy_notice": [
+    8,
+    8
+   ]
+  },
+  "wrong": [
+   "ej-01",
+   "ej-03",
+   "ej-05",
+   "gv-08",
+   "gv-09",
+   "gv-10",
+   "gv-11",
+   "gv-13",
+   "hf-05",
+   "hf-06",
+   "hf-07",
+   "hf-08",
+   "hf-09",
+   "lt-03",
+   "lt-06",
+   "lt-11",
+   "lt-16",
+   "lt-18",
+   "lt-19",
+   "ml-05",
+   "ml-09",
+   "mr-04",
+   "mr-05",
+   "mr-07",
+   "mr-08",
+   "pf-07",
+   "pf-08",
+   "pf-09",
+   "pf-10",
+   "pf-11",
+   "pf-18",
+   "pf-19",
+   "pf-20",
+   "pf-21",
+   "ri-16"
+  ]
+ },
+ {
+  "model": "deepseek/deepseek-v4.1-flash",
+  "lang": "en",
+  "web": false,
+  "answered": 116,
+  "correct": 78,
+  "score": 0.6724,
+  "traps_correct": 6,
+  "traps": 12,
+  "cost_usd": 0.0386,
+  "by_topic": {
+   "ejari": [
+    3,
+    5
+   ],
+   "golden_visa": [
+    10,
+    13
+   ],
+   "home_loan_fees": [
+    5,
+    10
+   ],
+   "mortgage_caps": [
+    9,
+    20
+   ],
+   "mortgage_limits": [
+    11,
+    13
+   ],
+   "mortgage_registration": [
+    4,
+    8
+   ],
+   "purchase_fees": [
+    12,
+    22
+   ],
+   "rent_increase": [
+    17,
+    17
+   ],
+   "tenancy_notice": [
+    7,
+    8
+   ]
+  },
+  "wrong": [
+   "ej-01",
+   "ej-05",
+   "gv-08",
+   "gv-09",
+   "gv-13",
+   "hf-05",
+   "hf-06",
+   "hf-07",
+   "hf-08",
+   "hf-09",
+   "lt-01",
+   "lt-04",
+   "lt-05",
+   "lt-06",
+   "lt-08",
+   "lt-10",
+   "lt-11",
+   "lt-13",
+   "lt-14",
+   "lt-16",
+   "lt-20",
+   "ml-09",
+   "ml-10",
+   "mr-04",
+   "mr-05",
+   "mr-07",
+   "mr-08",
+   "pf-03",
+   "pf-06",
+   "pf-07",
+   "pf-08",
+   "pf-10",
+   "pf-11",
+   "pf-13",
+   "pf-18",
+   "pf-19",
+   "pf-20",
+   "tn-05"
+  ]
+ },
+ {
+  "model": "google/gemini-4-hydrogen",
+  "lang": "en",
+  "web": false,
+  "answered": 116,
+  "correct": 104,
+  "score": 0.8966,
+  "traps_correct": 11,
+  "traps": 12,
+  "cost_usd": 0.3618,
+  "by_topic": {
+   "ejari": [
+    3,
+    5
+   ],
+   "golden_visa": [
+    11,
+    13
+   ],
+   "home_loan_fees": [
+    5,
+    10
+   ],
+   "mortgage_caps": [
+    20,
+    20
+   ],
+   "mortgage_limits": [
+    12,
+    13
+   ],
+   "mortgage_registration": [
+    7,
+    8
+   ],
+   "purchase_fees": [
+    21,
+    22
+   ],
+   "rent_increase": [
+    17,
+    17
+   ],
+   "tenancy_notice": [
+    8,
+    8
+   ]
+  },
+  "wrong": [
+   "ej-01",
+   "ej-05",
+   "gv-10",
+   "gv-11",
+   "hf-05",
+   "hf-06",
+   "hf-07",
+   "hf-08",
+   "hf-09",
+   "ml-10",
+   "mr-05",
+   "pf-07"
+  ]
+ },
+ {
+  "model": "openai/gpt-6.2-sol",
+  "lang": "en",
+  "web": false,
+  "answered": 116,
+  "correct": 109,
+  "score": 0.9397,
+  "traps_correct": 12,
+  "traps": 12,
+  "cost_usd": 0.0793,
+  "by_topic": {
+   "ejari": [
+    4,
+    5
+   ],
+   "golden_visa": [
+    12,
+    13
+   ],
+   "home_loan_fees": [
+    8,
+    10
+   ],
+   "mortgage_caps": [
+    20,
+    20
+   ],
+   "mortgage_limits": [
+    13,
+    13
+   ],
+   "mortgage_registration": [
+    7,
+    8
+   ],
+   "purchase_fees": [
+    20,
+    22
+   ],
+   "rent_increase": [
+    17,
+    17
+   ],
+   "tenancy_notice": [
+    8,
+    8
+   ]
+  },
+  "wrong": [
+   "ej-05",
+   "gv-09",
+   "hf-07",
+   "hf-09",
+   "mr-05",
+   "pf-07",
+   "pf-11"
+  ]
+ },
+ {
+  "model": "qwen/qwen4-max",
+  "lang": "en",
+  "web": false,
+  "answered": 116,
+  "correct": 87,
+  "score": 0.75,
+  "traps_correct": 11,
+  "traps": 12,
+  "cost_usd": 0.4527,
+  "by_topic": {
+   "ejari": [
+    2,
+    5
+   ],
+   "golden_visa": [
+    11,
+    13
+   ],
+   "home_loan_fees": [
+    5,
+    10
+   ],
+   "mortgage_caps": [
+    18,
+    20
+   ],
+   "mortgage_limits": [
+    10,
+    13
+   ],
+   "mortgage_registration": [
+    5,
+    8
+   ],
+   "purchase_fees": [
+    17,
+    22
+   ],
+   "rent_increase": [
+    12,
+    17
+   ],
+   "tenancy_notice": [
+    7,
+    8
+   ]
+  },
+  "wrong": [
+   "ej-01",
+   "ej-03",
+   "ej-05",
+   "gv-09",
+   "gv-10",
+   "hf-05",
+   "hf-06",
+   "hf-07",
+   "hf-08",
+   "hf-09",
+   "lt-02",
+   "lt-06",
+   "ml-05",
+   "ml-06",
+   "ml-09",
+   "mr-04",
+   "mr-05",
+   "mr-08",
+   "pf-07",
+   "pf-10",
+   "pf-11",
+   "pf-18",
+   "pf-19",
+   "ri-06",
+   "ri-08",
+   "ri-09",
+   "ri-11",
+   "ri-14",
+   "tn-05"
+  ]
+ },
+ {
+  "model": "anthropic/claude-sonnet-5.5",
+  "lang": "en",
+  "web": true,
+  "answered": 13,
+  "correct": 11,
+  "score": 0.8462,
+  "traps_correct": 0,
+  "traps": 0,
+  "cost_usd": 0.7394,
+  "by_topic": {
+   "ejari": [
+    0,
+    0
+   ],
+   "golden_visa": [
+    0,
+    0
+   ],
+   "home_loan_fees": [
+    3,
+    3
+   ],
+   "mortgage_caps": [
+    0,
+    1
+   ],
+   "mortgage_limits": [
+    0,
+    1
+   ],
+   "mortgage_registration": [
+    3,
+    3
+   ],
+   "purchase_fees": [
+    5,
+    5
+   ],
+   "rent_increase": [
+    0,
+    0
+   ],
+   "tenancy_notice": [
+    0,
+    0
+   ]
+  },
+  "wrong": [
+   "lt-06",
+   "ml-09"
+  ]
+ },
+ {
+  "model": "openai/gpt-6.2-sol",
+  "lang": "en",
+  "web": true,
+  "answered": 20,
+  "correct": 20,
+  "score": 1.0,
+  "traps_correct": 0,
+  "traps": 0,
+  "cost_usd": 0.4422,
+  "by_topic": {
+   "ejari": [
+    2,
+    2
+   ],
+   "golden_visa": [
+    3,
+    3
+   ],
+   "home_loan_fees": [
+    5,
+    5
+   ],
+   "mortgage_caps": [
+    1,
+    1
+   ],
+   "mortgage_limits": [
+    1,
+    1
+   ],
+   "mortgage_registration": [
+    3,
+    3
+   ],
+   "purchase_fees": [
+    5,
+    5
+   ],
+   "rent_increase": [
+    0,
+    0
+   ],
+   "tenancy_notice": [
+    0,
+    0
+   ]
+  },
+  "wrong": []
+ }
+]

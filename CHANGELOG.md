@@ -1,0 +1,16 @@
+# Changes
+
+## v1.0.0 (14 December 2026)
+
+First release.
+- 116 questions, each in English and Arabic: Dubai Land Department fees on a sale, an off-plan sale and a mortgage;
+  the Central Bank's loan-to-value caps (both versions) and other mortgage limits; home-loan fee caps; the
+  rent-increase bands of Decree 43/2013; tenancy notice periods; Ejari fees; the Golden Visa property route.
+- Every item cites rule records of dubai-property-rules v1.0.0 and their official sources, read on 13 December 2026.
+- A standard-library runner and scorer, task files for lm-evaluation-harness and lighteval, and a Hugging Face dataset
+  card.
+- Results of December 2026 for five models, in English and Arabic, with every raw answer.
+
+## Retired items
+
+None yet. An item whose rule changes is retired here with its id and date, and never edited.

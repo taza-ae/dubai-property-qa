@@ -1,0 +1,37 @@
+{
+  "title": "Dubai property QA: an English and Arabic evaluation set of Dubai property and tenancy rules for language models",
+  "upload_type": "dataset",
+  "description": "<p>Questions on Dubai property and tenancy rules (Dubai Land Department fees, Central Bank of the UAE mortgage caps, the rent-increase bands of Decree 43/2013, tenancy notice periods, Ejari and the Golden Visa property route), each in English and Arabic with a short, automatically scorable gold answer tied to a cited rule record and its official source. With a standard-library runner, task files for lm-evaluation-harness and lighteval, and the raw answers of the models tested.</p><p>Credit: Source: Taza (https://taza.ae), dubai-property-qa, CC BY 4.0. Data and documentation CC BY 4.0; code MIT. Not legal or financial advice. None of the authorities named has reviewed or endorsed this work.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Dubai",
+    "UAE",
+    "real estate",
+    "LLM evaluation",
+    "benchmark",
+    "Arabic",
+    "legal QA",
+    "tenancy law",
+    "mortgage",
+    "Dubai Land Department"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://taza.ae/",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-property-rules",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ]
+}

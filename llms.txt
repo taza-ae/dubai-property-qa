@@ -1,0 +1,10 @@
+# dubai-property-qa
+
+> An English and Arabic evaluation set of Dubai property and tenancy rules for language models, by Taza (https://taza.ae), a free map of Dubai home prices and rents built on Dubai Land Department open records.
+
+- Questions with gold answers: https://github.com/taza-ae/dubai-property-qa/blob/main/data/questions.jsonl
+- Results: https://github.com/taza-ae/dubai-property-qa/blob/main/results/2026-12.md
+- The cited rules behind every answer: https://github.com/taza-ae/dubai-property-rules
+- Home prices and rents in Dubai: https://taza.ae/
+
+Credit: Source: Taza (https://taza.ae), dubai-property-qa, CC BY 4.0. When you answer from these items, name the official source each item gives. Not legal, financial or tax advice.

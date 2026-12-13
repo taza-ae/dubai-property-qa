@@ -1,0 +1,24 @@
+name: tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: taza-ae/dubai-property-rules
+          path: dubai-property-rules
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Items are valid and every gold answer matches the rules library
+        run: python3 tools/build_questions.py --check --rules dubai-property-rules
+      - name: Scorer
+        run: python3 -m unittest discover -s tests -v
+      - name: Published table is reproduced from the raw answers
+        run: python3 tools/check_results.py

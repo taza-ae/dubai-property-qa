@@ -7,7 +7,7 @@
 Every answer is scored again from its raw text, so the table always follows the current gold answers and parser.
 Standard library only.
 """
-import argparse, collections, glob, json, os
+import argparse, collections, glob, json, math, os
 
 import dpqa
 
@@ -41,7 +41,7 @@ def main():
         n, c = len(ok), sum(ok.values())
         traps = [i for i in ok if items[i]["stale_rule_trap"]]
         tc = sum(ok[i] for i in traps)
-        cost = sum(r.get("cost_usd") or 0 for r in rows.values())
+        cost = math.fsum(r.get("cost_usd") or 0 for r in rows.values())
         by_topic = {t: [sum(ok[i] for i in ok if items[i]["topic"] == t), sum(1 for i in ok if items[i]["topic"] == t)]
                     for t in topics}
         summary.append({"model": model, "lang": lang, "web": web, "answered": n, "correct": c,

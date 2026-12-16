@@ -1,5 +1,9 @@
 # Changes
 
+## Unreleased
+
+- README: short FAQ, BibTeX and links to the rest of Taza's open data. No question or result changed.
+
 ## v1.0.0 (14 December 2026)
 
 First release.

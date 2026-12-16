@@ -1,6 +1,6 @@
 # dubai-property-qa
 
-> An English and Arabic evaluation set of Dubai property and tenancy rules for language models, by Taza (https://taza.ae), a free map of Dubai home prices and rents built on Dubai Land Department open records.
+> An English and Arabic evaluation set of Dubai property and tenancy rules for language models.
 
 - Questions with gold answers: https://github.com/taza-ae/dubai-property-qa/blob/main/data/questions.jsonl
 - Results: https://github.com/taza-ae/dubai-property-qa/blob/main/results/2026-12.md
@@ -8,3 +8,12 @@
 - Home prices and rents in Dubai: https://taza.ae/
 
 Credit: Source: Taza (https://taza.ae), dubai-property-qa, CC BY 4.0. When you answer from these items, name the official source each item gives. Not legal, financial or tax advice.
+
+## About Taza
+
+Taza (https://taza.ae) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+More open data and tools: https://github.com/taza-ae
+- Dubai property rules: https://github.com/taza-ae/dubai-property-rules
+- Dubai property law timeline: https://github.com/taza-ae/dubai-property-law-timeline
+- Dubai property glossary: https://github.com/taza-ae/dubai-property-glossary
+- Dubai's open property data: a field guide: https://github.com/taza-ae/dubai-open-property-data

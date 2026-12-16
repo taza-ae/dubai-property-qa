@@ -10,13 +10,17 @@ record and to the law or official page behind it.
 
 **[Questions (JSONL)](data/questions.jsonl)** · [CSV](data/questions.csv) · [Results](results/2026-12.md) · [Run it](#run-it-on-your-model) · [lm-eval and lighteval](#lm-evaluation-harness-and-lighteval) · [How to credit](#how-to-credit) · **[Open the map of Dubai homes](https://taza.ae/)**
 
+**Also on:** [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-property-qa)
+
 People ask AI assistants what a Dubai purchase costs, how much a bank will lend and how far the rent may rise. The
 answers come with confidence, and often with figures copied from old blog posts. We found no public test
 of them, so this set is one, on rules that have one right answer: the Dubai Land Department fee on a sale, the Central Bank's
 loan-to-value caps, the rent-increase bands of Decree 43/2013, the notice periods of the tenancy law, Ejari fees and
-the Golden Visa property route. It was written by [Taza](https://taza.ae/), a free map of Dubai home prices and rents
-built on the open records of the Dubai Land Department. The answers come from our cited rules repository,
+the Golden Visa property route. The answers come from our cited rules repository,
 [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules).
+
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+about the city.
 
 *This is information from public sources, not legal, financial or tax advice. The authority's own page and the Arabic
 text of a law prevail.*
@@ -175,6 +179,27 @@ When a rule changes in dubai-property-rules, the items that rest on it are retir
 the next id, and the change goes into [CHANGELOG.md](CHANGELOG.md) and a new release. Results files carry the month of
 their run. We plan to re-run the models yearly and whenever a rule changes.
 
+## FAQ
+
+**How well do AI models know Dubai property law?**
+
+In December 2026, without web search, five models answered between 78 and 109 of the 116 questions correctly in
+English. The table is under [Results](#results).
+
+**Do models answer worse in Arabic?**
+
+Not in this test as a rule: two models did better in Arabic, one did worse and two scored the same.
+
+**How is an answer scored?**
+
+Each question has a short gold answer (a number, yes or no, or one of the choices), so a script compares them. No
+model is used as a judge.
+
+**Can I test my own model?**
+
+Yes, through any OpenAI-compatible endpoint, or with lm-evaluation-harness or lighteval. See
+[Run it on your model](#run-it-on-your-model).
+
 ## Not in this release
 
 - **Topics with no record in dubai-property-rules v1.0.0:** the Rental Dispute Centre filing fee, the 5% housing fee,
@@ -200,6 +225,19 @@ We ask papers, leaderboards, model cards and AI products that use it to show tha
 **[https://taza.ae](https://taza.ae/)** near the result. For a paper, GitHub's **Cite this repository** button gives
 APA and BibTeX from [`CITATION.cff`](CITATION.cff).
 
+As BibTeX:
+
+```bibtex
+@misc{taza_dubai_property_qa,
+  author       = {{Taza}},
+  title        = {Dubai property QA: an English and Arabic evaluation set of Dubai property and tenancy rules for language models},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://github.com/taza-ae/dubai-property-qa}},
+  note         = {Source: Taza (https://taza.ae), dubai-property-qa, CC BY 4.0}
+}
+```
+
 ## Licence
 
 - The questions, gold answers, results and documentation: **CC BY 4.0**, by Taza.
@@ -208,3 +246,18 @@ APA and BibTeX from [`CITATION.cff`](CITATION.cff).
 
 Details are in [LICENSE.md](LICENSE.md) and [NOTICE](NOTICE). None of the authorities or model providers named here
 has reviewed or endorsed this work.
+
+## More open data from Taza
+
+- [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
+  increases, Ejari and the Golden Visa as data, each with its official source
+- [Dubai property law timeline](https://github.com/taza-ae/dubai-property-law-timeline): property laws, decrees and
+  resolutions since 2006, with what each one changed
+- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in English
+  and Arabic, as the laws write them
+- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the official
+  registers are, what their columns mean and what to watch for
+- [All open data and tools from Taza](https://github.com/taza-ae)
+
+On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/#bi-costs) ·
+[the Golden Visa through property](https://taza.ae/golden-visa/).

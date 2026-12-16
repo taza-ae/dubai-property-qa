@@ -39,8 +39,7 @@ People ask AI assistants what a Dubai purchase costs, how much a bank will lend 
 answers come with confidence, and often with figures copied from old blog posts. We found no public test
 of them, so this set is one, on rules that have one right answer: the Dubai Land Department fee on a sale, the Central Bank's
 loan-to-value caps, the rent-increase bands of Decree 43/2013, the notice periods of the tenancy law, Ejari fees and
-the Golden Visa property route. It was written by [Taza](https://taza.ae/), a free map of Dubai home prices and rents
-built on the open records of the Dubai Land Department. The answers come from our cited rules repository,
+the Golden Visa property route. It was written by [Taza](https://taza.ae/). The answers come from our cited rules repository,
 [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules).
 
 *This is information from public sources, not legal, financial or tax advice. The authority's own page and the Arabic
@@ -243,3 +242,23 @@ APA and BibTeX from [`CITATION.cff`](https://github.com/taza-ae/dubai-property-q
 
 Details are in [LICENSE.md](https://github.com/taza-ae/dubai-property-qa/blob/main/LICENSE.md) and [NOTICE](https://github.com/taza-ae/dubai-property-qa/blob/main/NOTICE). None of the authorities or model providers named here
 has reviewed or endorsed this work.
+
+## About Taza
+
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+about the city.
+
+## More open data from Taza
+
+- [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
+  increases, Ejari and the Golden Visa as data, each with its official source
+- [Dubai property law timeline](https://github.com/taza-ae/dubai-property-law-timeline): property laws, decrees and
+  resolutions since 2006, with what each one changed
+- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in English
+  and Arabic, as the laws write them
+- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the official
+  registers are, what their columns mean and what to watch for
+- [All open data and tools from Taza](https://github.com/taza-ae)
+
+On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/#bi-costs) ·
+[the Golden Visa through property](https://taza.ae/golden-visa/).

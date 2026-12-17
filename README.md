@@ -251,13 +251,13 @@ has reviewed or endorsed this work.
 
 - [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
   increases, Ejari and the Golden Visa as data, each with its official source
+- [Dubai property skills](https://github.com/taza-ae/dubai-property-skills): agent skills that work out fees,
+  mortgages and rent rises from cited rules
 - [Dubai property law timeline](https://github.com/taza-ae/dubai-property-law-timeline): property laws, decrees and
   resolutions since 2006, with what each one changed
-- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in English
-  and Arabic, as the laws write them
-- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the official
-  registers are, what their columns mean and what to watch for
-- [All open data and tools from Taza](https://github.com/taza-ae)
+- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in
+  English and Arabic, as the laws write them
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/#bi-costs) ·
 [the Golden Visa through property](https://taza.ae/golden-visa/).

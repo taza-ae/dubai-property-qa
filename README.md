@@ -62,7 +62,7 @@ What we saw:
 These scores show how five models answered these questions on one day with these settings. They are not a ranking of
 the models in general. Every raw answer is in [`results/raw/`](results/raw/), and
 [`results/2026-12.md`](results/2026-12.md) has the full table with costs, by topic, and the web-search sample. The
-whole run cost about US$4.50 in API fees.
+runs in the table cost about US$4 in API fees.
 
 ## What is in it
 

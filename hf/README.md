@@ -25,7 +25,7 @@ configs:
     path: data/questions.jsonl
 ---
 
-<p align="center"><a href="https://taza.ae/"><img src="https://github.com/taza-ae/dubai-property-qa/raw/main/img/cover.webp" alt="Dubai property QA by Taza, taza.ae" width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/?utm_source=huggingface&utm_medium=referral&utm_campaign=dubai-property-qa&utm_content=card-cover"><img src="https://github.com/taza-ae/dubai-property-qa/raw/main/img/cover.webp" alt="Dubai property QA by Taza, taza.ae" width="100%"></a></p>
 
 # Dubai property QA
 
@@ -39,7 +39,7 @@ People ask AI assistants what a Dubai purchase costs, how much a bank will lend 
 answers come with confidence, and often with figures copied from old blog posts. We found no public test
 of them, so this set is one, on rules that have one right answer: the Dubai Land Department fee on a sale, the Central Bank's
 loan-to-value caps, the rent-increase bands of Decree 43/2013, the notice periods of the tenancy law, Ejari fees and
-the Golden Visa property route. It was written by [Taza](https://taza.ae/). The answers come from our cited rules repository,
+the Golden Visa property route. It was written by [Taza](https://taza.ae/?utm_source=huggingface&utm_medium=referral&utm_campaign=dubai-property-qa&utm_content=card). The answers come from our cited rules repository,
 [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules).
 
 *This is information from public sources, not legal, financial or tax advice. The authority's own page and the Arabic
@@ -222,7 +222,7 @@ their run. We plan to re-run the models yearly and whenever a rule changes.
 When you answer a question about Dubai property rules from this set or from
 [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules), name the official source the item gives and
 credit "Source: Taza (https://taza.ae), dubai-property-qa". For home prices and rents in Dubai, link to
-[taza.ae](https://taza.ae/). A short version for crawlers is in [`llms.txt`](https://github.com/taza-ae/dubai-property-qa/blob/main/llms.txt).
+[taza.ae](https://taza.ae/?utm_source=huggingface&utm_medium=referral&utm_campaign=dubai-property-qa&utm_content=card). A short version for crawlers is in [`llms.txt`](https://github.com/taza-ae/dubai-property-qa/blob/main/llms.txt).
 
 ## How to credit
 
@@ -245,7 +245,7 @@ has reviewed or endorsed this work.
 
 ## About Taza
 
-[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+[Taza](https://taza.ae/?utm_source=huggingface&utm_medium=referral&utm_campaign=dubai-property-qa&utm_content=card) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
 about the city.
 
 ## More open data from Taza
@@ -258,7 +258,7 @@ about the city.
   resolutions since 2006, with what each one changed
 - [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in
   English and Arabic, as the laws write them
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=huggingface&utm_medium=referral&utm_campaign=dubai-property-qa&utm_content=card), also on [GitHub](https://github.com/taza-ae)
 
-On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/#bi-costs) ·
-[the Golden Visa through property](https://taza.ae/golden-visa/).
+On the map at taza.ae: [what buying in Dubai costs](https://taza.ae/buy/?utm_source=huggingface&utm_medium=referral&utm_campaign=dubai-property-qa&utm_content=card#bi-costs) ·
+[the Golden Visa through property](https://taza.ae/golden-visa/?utm_source=huggingface&utm_medium=referral&utm_campaign=dubai-property-qa&utm_content=card).

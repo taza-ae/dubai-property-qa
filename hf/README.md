@@ -176,10 +176,15 @@ The prompt and the scorer are in [`dpqa.py`](https://github.com/taza-ae/dubai-pr
       --include_path integrations/lm_eval --apply_chat_template
   ```
 
-- [`integrations/lighteval/dubai_property_qa.py`](https://github.com/taza-ae/dubai-property-qa/blob/main/integrations/lighteval/dubai_property_qa.py) is a community task for
-  [lighteval](https://github.com/huggingface/lighteval), the runner behind the Open Arabic LLM Leaderboard. It is
-  written for the lighteval 0.10+ task API but not yet tested against a lighteval release. Reports and fixes are
-  welcome.
+- [`integrations/lighteval/dubai_property_qa.py`](https://github.com/taza-ae/dubai-property-qa/blob/main/integrations/lighteval/dubai_property_qa.py) is a task file for
+  [lighteval](https://github.com/huggingface/lighteval), the runner behind the Open Arabic LLM Leaderboard, with the
+  tasks `dubai_property_qa:en` and `dubai_property_qa:ar`. We ran it end to end with lighteval 0.13.0 on a small model
+  and five questions per language. Its scorer gives the same verdict as `dpqa.py` on all 1,193 published raw answers.
+
+  ```
+  lighteval accelerate "model_name=<model>" "dubai_property_qa:en|0,dubai_property_qa:ar|0" \
+      --custom-tasks integrations/lighteval/dubai_property_qa.py
+  ```
 
 Both read the dataset from the Hugging Face Hub, `taza-ae/dubai-property-qa` (the card is in [`hf/`](https://github.com/taza-ae/dubai-property-qa/blob/main/hf/)). If you
 need the local file, point `dataset_path` at `json` with `data_files: data/questions.jsonl`.

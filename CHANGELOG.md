@@ -3,6 +3,8 @@
 ## Unreleased
 
 - README: short FAQ, BibTeX and links to the rest of Taza's open data. No question or result changed.
+- lighteval: a new task file that runs with lighteval 0.13.0; the first one did not. The tasks are now named
+  `dubai_property_qa:en` and `dubai_property_qa:ar`.
 
 ## v1.0.0 (14 December 2026)
 

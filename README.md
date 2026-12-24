@@ -258,8 +258,8 @@ has reviewed or endorsed this work.
   increases, Ejari and the Golden Visa as data, each with its official source
 - [Dubai rules for AI agents](https://github.com/taza-ae/dubai-rules-mcp): an MCP server that answers on property
   rules, fees and addresses from tables with sources
-- [UAE place names bench](https://github.com/taza-ae/uae-place-names-bench): a test of how well search models match
-  place names written in Arabic and in English
+- [Dubai housing documents bench](https://github.com/taza-ae/dubai-housing-docs-bench): 600 made-up contracts,
+  bills and cheques in English and Arabic, to test how well a model reads them
 - [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in
   English and Arabic, as the laws write them
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-qa&utm_content=readme), also on [GitHub](https://github.com/taza-ae)

@@ -251,10 +251,10 @@ has reviewed or endorsed this work.
 
 - [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
   increases, Ejari and the Golden Visa as data, each with its official source
-- [Dubai property skills](https://github.com/taza-ae/dubai-property-skills): agent skills that work out fees,
-  mortgages and rent rises from cited rules
-- [Dubai property law timeline](https://github.com/taza-ae/dubai-property-law-timeline): property laws, decrees and
-  resolutions since 2006, with what each one changed
+- [Dubai rules for AI agents](https://github.com/taza-ae/dubai-rules-mcp): an MCP server that answers on property
+  rules, fees and addresses from tables with sources
+- [UAE place names bench](https://github.com/taza-ae/uae-place-names-bench): a test of how well search models match
+  place names written in Arabic and in English
 - [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in
   English and Arabic, as the laws write them
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-property-qa&utm_content=readme), also on [GitHub](https://github.com/taza-ae)

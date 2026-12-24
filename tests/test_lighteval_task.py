@@ -77,7 +77,7 @@ class LightevalTask(unittest.TestCase):
             self.assertIsNotNone(install, "no install line for lighteval")
             tested = re.search(r"with lighteval (\d+\.\d+\.\d+)", re.sub(r"\s+", " ", page)).group(1)
             self.assertIn('"lighteval==%s"' % tested, install.group(1))
-            for library in ("huggingface_hub", "transformers", "datasets"):
+            for library in ("huggingface_hub", "transformers", "datasets", "xxhash"):
                 self.assertRegex(install.group(1), '"%s[^"]*<' % library)
 
 

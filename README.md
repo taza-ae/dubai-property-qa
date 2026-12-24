@@ -153,7 +153,7 @@ The prompt and the scorer are in [`dpqa.py`](dpqa.py).
   Keep the versions in the install line: lighteval 0.13.0 does not run with the newest releases of these libraries.
 
   ```
-  pip install "lighteval==0.13.0" "huggingface_hub>=0.34,<1" "transformers<5" "datasets<4.5"
+  pip install "lighteval==0.13.0" "huggingface_hub>=0.34,<1" "transformers<5" "datasets<4.5" "xxhash<4"
   lighteval accelerate "model_name=<model>" "dubai_property_qa:en|0,dubai_property_qa:ar|0" \
       --custom-tasks integrations/lighteval/dubai_property_qa.py
   ```

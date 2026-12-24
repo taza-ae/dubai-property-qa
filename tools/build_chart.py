@@ -9,7 +9,7 @@ run = sys.argv[1] if len(sys.argv) > 1 else "2026-12"
 S = [s for s in json.load(open(os.path.join(HERE, "results", run + ".json"))) if not s["web"]]
 models = sorted({s["model"] for s in S}, key=lambda m: -max(x["score"] for x in S if x["model"] == m))
 N = max(s["answered"] for s in S)
-NAMES = {"anthropic/claude-sonnet-5.5": "Claude Sonnet 5.5", "openai/gpt-6.2-sol": "GPT-6.2 Sol",
+NAMES = {"openai/gpt-6.2-sol": "GPT-6.2 Sol",
          "google/gemini-4-hydrogen": "Gemini 4 Hydrogen", "deepseek/deepseek-v4.1-flash": "DeepSeek V4.1 Flash",
          "qwen/qwen4-max": "Qwen4 Max"}
 rows = ""

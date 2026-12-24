@@ -2,7 +2,9 @@
 
 ## v1.0.1 (24 December 2026)
 
-- README: short FAQ, BibTeX and links to the rest of Taza's open data. No question or result changed.
+- README: short FAQ, BibTeX and links to the rest of Taza's open data. No question changed.
+- Results: the table now shows four models. One of the five in v1.0.0 was taken out, with its raw answers, and the
+  averages in the README are worked out again over the eight runs that stay. No other score changed.
 - lighteval: a new task file that runs with lighteval 0.13.0; the first one did not. The tasks are now named
   `dubai_property_qa:en` and `dubai_property_qa:ar`. The README names library versions it works with.
 - Tests: the lighteval task gives the same verdict as the scorer on every published answer.

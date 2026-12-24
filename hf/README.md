@@ -57,9 +57,9 @@ Code, raw model answers and the CI checks live on GitHub: https://github.com/taz
 
 ## Results
 
-<p align="center"><img src="https://github.com/taza-ae/dubai-property-qa/raw/main/img/scores.webp" alt="Correct answers out of 116, no web search. GPT-6.2 Sol: 109 in English, 107 in Arabic. Gemini 4 Hydrogen: 104 and 107. Qwen4 Max: 87 and 90. Claude Sonnet 5.5: 81 and 81. DeepSeek V4.1 Flash: 78 and 78." width="100%"></p>
+<p align="center"><img src="https://github.com/taza-ae/dubai-property-qa/raw/main/img/scores.webp" alt="Correct answers out of 116, no web search. GPT-6.2 Sol: 109 in English, 107 in Arabic. Gemini 4 Hydrogen: 104 and 107. Qwen4 Max: 87 and 90. DeepSeek V4.1 Flash: 78 and 78." width="100%"></p>
 
-Five models were tested on 13–14 December 2026 through OpenRouter. Settings: temperature 0, low reasoning effort, no
+Four models are shown, tested on 13–14 December 2026 through OpenRouter. Settings: temperature 0, low reasoning effort, no
 web search. Every question was asked in English and again in Arabic.
 
 | Model | English | Arabic |
@@ -67,13 +67,12 @@ web search. Every question was asked in English and again in Arabic.
 | GPT-6.2 Sol | 109 / 116 (94.0%) | 107 / 116 (92.2%) |
 | Gemini 4 Hydrogen | 104 / 116 (89.7%) | 107 / 116 (92.2%) |
 | Qwen4 Max | 87 / 116 (75.0%) | 90 / 116 (77.6%) |
-| Claude Sonnet 5.5 | 81 / 116 (69.8%) | 81 / 116 (69.8%) |
 | DeepSeek V4.1 Flash | 78 / 116 (67.2%) | 78 / 116 (67.2%) |
 
 What we saw:
 
-- **Exact fees trip models more than calculations.** Recall items were answered right 76.8% of the time across the
-  ten runs, against 85.6% for items that ask for a calculation from rules the model knows. Most of the misses are
+- **Exact fees trip models more than calculations.** Recall items were answered right 79.8% of the time across the
+  eight runs, against 86.5% for items that ask for a calculation from rules the model knows. Most of the misses are
   small figures with an official value and many unofficial ones.
 - **Four items beat every model in both languages:**
   - the trustee office fee for a mortgage on an off-plan home (AED 5,000);
@@ -83,16 +82,16 @@ What we saw:
   total); 60 or 30 days to register an off-plan sale in Oqood (the DLD says 90); AED 500 for bank letters and NOCs that
   the Central Bank caps at 85 to 150.
 - **Changed rules held up better than we expected.** The 12 "stale rule" items ask about the 2020 rise in
-  loan-to-value caps, the old age limits and past versions of a rule. They were answered right 84% of the time, above
-  the 79% of the other items.
-- **Arabic was not weaker.** Four of the five models scored the same or higher in Arabic than in English.
+  loan-to-value caps, the old age limits and past versions of a rule. They were answered right 85% of the time, above
+  the 82% of the other items.
+- **Arabic was not weaker.** Three of the four models scored the same or higher in Arabic than in English.
 - **Web search closes most of the gap.** On the 20 hardest items, GPT-6.2 Sol went from 13 to 20 right with
-  OpenRouter's web plugin. Claude Sonnet 5.5 went from 0 to 11 of the 13 items it ran before our cost cap stopped it.
+  OpenRouter's web plugin.
 
-These scores show how five models answered these questions on one day with these settings. They are not a ranking of
+These scores show how four models answered these questions on one day with these settings. They are not a ranking of
 the models in general. Every raw answer is in [`results/raw/`](https://github.com/taza-ae/dubai-property-qa/blob/main/results/raw/), and
 [`results/2026-12.md`](https://github.com/taza-ae/dubai-property-qa/blob/main/results/2026-12.md) has the full table with costs, by topic, and the web-search sample. The
-runs in the table cost about US$4 in API fees.
+runs in the table cost about US$2 in API fees.
 
 ## What is in it
 
@@ -179,7 +178,7 @@ The prompt and the scorer are in [`dpqa.py`](https://github.com/taza-ae/dubai-pr
 - [`integrations/lighteval/dubai_property_qa.py`](https://github.com/taza-ae/dubai-property-qa/blob/main/integrations/lighteval/dubai_property_qa.py) is a task file for
   [lighteval](https://github.com/huggingface/lighteval), the runner behind the Open Arabic LLM Leaderboard, with the
   tasks `dubai_property_qa:en` and `dubai_property_qa:ar`. We ran it end to end with lighteval 0.13.0 on a small model
-  and five questions per language. Its scorer gives the same verdict as `dpqa.py` on all 1,193 published raw answers.
+  and five questions per language. Its scorer gives the same verdict as `dpqa.py` on all 948 published raw answers.
   Keep the versions in the install line: lighteval 0.13.0 does not run with the newest releases of these libraries.
 
   ```

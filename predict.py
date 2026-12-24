@@ -6,7 +6,7 @@ Works with any OpenAI-compatible chat endpoint (OpenAI, OpenRouter, vLLM, llama.
     export OPENAI_API_KEY=...            # or pass --key-env
     python3 predict.py --model gpt-4o-mini --lang en
     python3 predict.py --base-url https://openrouter.ai/api/v1 --key-env OPENROUTER_API_KEY \
-        --model anthropic/claude-sonnet-5.5 --lang ar
+        --model google/gemini-4-hydrogen --lang ar
     python3 predict.py --base-url http://localhost:8000/v1 --model my-model --lang both --limit 10
 
 Answers go to results/raw/<model>.<lang>[.web].jsonl, one line per item, and a run can be resumed: items already in

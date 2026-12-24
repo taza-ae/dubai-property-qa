@@ -150,8 +150,10 @@ The prompt and the scorer are in [`dpqa.py`](dpqa.py).
   [lighteval](https://github.com/huggingface/lighteval), the runner behind the Open Arabic LLM Leaderboard, with the
   tasks `dubai_property_qa:en` and `dubai_property_qa:ar`. We ran it end to end with lighteval 0.13.0 on a small model
   and five questions per language. Its scorer gives the same verdict as `dpqa.py` on all 1,193 published raw answers.
+  Keep the versions in the install line: lighteval 0.13.0 does not run with the newest releases of these libraries.
 
   ```
+  pip install "lighteval==0.13.0" "huggingface_hub>=0.34,<1" "transformers<5" "datasets<4.5"
   lighteval accelerate "model_name=<model>" "dubai_property_qa:en|0,dubai_property_qa:ar|0" \
       --custom-tasks integrations/lighteval/dubai_property_qa.py
   ```

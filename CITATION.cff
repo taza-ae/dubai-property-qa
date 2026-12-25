@@ -12,8 +12,8 @@ authors:
   - name: "Taza"
     website: "https://taza.ae/"
     email: "info@taza.ae"
-version: "1.0.1"
-date-released: "2026-12-24"
+version: "1.0.2"
+date-released: "2026-12-25"
 url: "https://taza.ae/"
 repository-code: "https://github.com/taza-ae/dubai-property-qa"
 license:

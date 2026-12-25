@@ -22,7 +22,7 @@ SRC = {
     "dld_initial_sale": "https://dubailand.gov.ae/en/eservices/request-to-register-the-initial-sale/",
     "dld_mortgage": "https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/",
     "dld_ejari": "https://dubailand.gov.ae/en/eservices/registration-and-renewal-of-lease-application/",
-    "dld_golden_visa": "https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
+    "dld_golden_visa": "https://web.archive.org/web/20261223071449/https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
     "gdrfa_golden_visa": "https://gdrfad.gov.ae/en/node/13914",
     "cbuae_mortgage_regs": "https://rulebook.centralbank.ae/node/2850",
     "cbuae_mortgage_regs_v1": "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_2850_VER1.pdf",

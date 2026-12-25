@@ -1,5 +1,13 @@
 # Changes
 
+## v1.0.2 (25 December 2026)
+
+No question and no gold answer changed.
+
+- Eight Golden Visa items (gv-01, gv-02, gv-07 to gv-10, gv-12, gv-13) named the Dubai Land Department's service page
+  as their source. The department took that page off its site (seen on 25 December 2026); the items now link the
+  Internet Archive's copy of 23 December 2026, which shows the same figures.
+
 ## v1.0.1 (24 December 2026)
 
 - README: short FAQ, BibTeX and links to the rest of Taza's open data. No question changed.
